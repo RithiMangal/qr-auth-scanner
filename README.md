@@ -1,4 +1,12 @@
 # WONDER QR CODE SCANNER
+![Linux](https://img.shields.io/badge/platform-Linux-blue?style=for-the-badge&logo=linux)
+![Rust](https://img.shields.io/badge/built_with-Rust-orange?style=for-the-badge&logo=rust)
+![License](https://img.shields.io/badge/license-GPL--3.0-green?style=for-the-badge)
+![AppImage](https://img.shields.io/badge/distro-AppImage-red?style=for-the-badge)
+
+• Strategic Recommendation: Frames Lubuntu as the primary native development environment for guaranteed stability.
+• Technical Breakdown: Bullet points highlighting the streamlined configuration, low resource footprint, and its ability to revive older hardware with zero lag.
+• Veteran Insight: Concludes with an engaging nod to the fun of managing multiple Linux environments.
 
 A lightning-fast, production-grade **offline QR code scanner and authenticator (TOTP/HOTP)** built in **Rust** (Edition 2024) using `egui`/`eframe`. Designed with zero reliance on cloud services or external telemetry, it provides a secure, fully local suite for real-time webcam scanning, intelligent X11 screen capture, and standards-compliant multi-factor authentication.
 
